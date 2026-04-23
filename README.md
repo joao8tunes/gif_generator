@@ -2,6 +2,8 @@
 
 A simple and intuitive Streamlit app to generate animated GIF files from uploaded images.
 
+[Click here](https://gif-generator.streamlit.app/) to test the app directly on Streamlit.
+
 ## Features
 
 - Uploads image files directly in the browser
